@@ -5,8 +5,8 @@
 --- 
 ### For now I know :
 
-- <b>Java</b> _Basics_ (more than python)
+- <b>Java</b> _Basics_ 
 - <b>Python</b> _Basics_
-- <b>Linotte</b> (_atleast for longer_)
+- <b>Linotte</b> 
     
 
