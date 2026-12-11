@@ -8,5 +8,5 @@
 - <b>Java</b> _Basics_ 
 - <b>Python</b> _Basics_
 - <b>Linotte</b> 
-    
-
+---
+<p>Most of my projects would be from college's lessons, to try what i see.</p>
