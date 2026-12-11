@@ -9,4 +9,4 @@
 - <b>Python</b> _Basics_
 - <b>Linotte</b> 
 ---
-<p>Most of my projects would be from college's lessons, to try what i see.</p>
+<p>Most of my projects would be from college's lessons, to try what I see.</p>
